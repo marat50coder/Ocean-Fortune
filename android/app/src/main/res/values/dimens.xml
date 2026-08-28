@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Matches SkyLadder adaptive-icon inset (see ic_launcher.xml). -->
     <fraction name="ic_launcher_inset">17%</fraction>
 </resources>

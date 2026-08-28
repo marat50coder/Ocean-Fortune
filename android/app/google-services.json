@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473266475931",
+    "project_id": "ocean-fortune-43e14",
+    "storage_bucket": "ocean-fortune-43e14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473266475931:android:47834d751109484c25473e",
+        "android_client_info": {
+          "package_name": "com.oceanfortune.oceanfortunegame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJMwAYK3S68z658QHQzuwBlsquNIsywb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -5,12 +5,12 @@ class Assets {
   static const play = 'assets/Ocean_Fortune_gameplay_assets';
   static const sprites = 'assets/sprites';
 
-  static const loadingH = '$extra/Horizontal_Loading_Screen.webp';
-  static const loadingV = '$extra/Vertical_Loading_Screen.webp';
-  static const noWifiH = '$extra/Horizontal_Nowifi_Screen.webp';
-  static const noWifiV = '$extra/Vertical_Nowifi_Screen.webp';
-  static const notifyH = '$extra/Horizontal_Notifications_Screen.webp';
-  static const notifyV = '$extra/Vertical_Notifications_Screen.webp';
+  static const loadingH = '$extra/quay_dawn_wide.webp';
+  static const loadingV = '$extra/quay_dawn_tall.webp';
+  static const noWifiH = '$extra/slack_tide_wide.webp';
+  static const noWifiV = '$extra/slack_tide_tall.webp';
+  static const notifyH = '$extra/lantern_opt_wide.webp';
+  static const notifyV = '$extra/lantern_opt_tall.webp';
   static const logo = '$sprites/logo.png';
 
   static const bgCoastal = '$play/Coastal_Ocean_Background_asset.webp';
@@ -92,70 +92,70 @@ class Assets {
   ];
 
   static List<String> get bootImages => [
-        loadingH,
-        loadingV,
-        logo,
-        bgHarbor,
-        fisherman,
-        boatMain,
-        oceanMap,
-      ];
+    loadingH,
+    loadingV,
+    logo,
+    bgHarbor,
+    fisherman,
+    boatMain,
+    oceanMap,
+  ];
 
   static List<String> get gameplayImages => [
-        bgCoastal,
-        bgCoral,
-        bgDeep,
-        bgArchipelago,
-        ...buoys,
-        ...nets,
-        boat1,
-        boat2,
-        boat3,
-        giant,
-        lift,
-        statue,
-        sunkenShip,
-        sunkenBoat,
-        rockLarge,
-        chestGolden,
-        artifactAncient,
-        '$sprites/fish_blue_tang.png',
-        '$sprites/fish_clown.png',
-        '$sprites/fish_tuna.png',
-        '$sprites/fish_yellow_tang.png',
-        '$sprites/fish_stripe.png',
-        '$sprites/fish_puffer.png',
-        '$sprites/fish_barracuda.png',
-        '$sprites/fish_purple.png',
-        '$sprites/fish_cosmic.png',
-        '$sprites/fish_golden.png',
-        '$sprites/fish_crystal.png',
-        '$sprites/fish_runic.png',
-        '$sprites/chest_wood.png',
-        '$sprites/chest_nautical.png',
-        '$sprites/chest_royal.png',
-        '$sprites/chest_sunken.png',
-        '$sprites/artifact_compass.png',
-        '$sprites/artifact_idol.png',
-        '$sprites/artifact_chalice.png',
-        '$sprites/artifact_medallion.png',
-        '$sprites/res_pearl.png',
-        '$sprites/res_shell.png',
-        '$sprites/res_crystal.png',
-        '$sprites/res_coral.png',
-        '$sprites/monster_angler.png',
-        '$sprites/monster_crab.png',
-        '$sprites/monster_kraken.png',
-        '$sprites/monster_eel.png',
-        '$sprites/monster_serpent.png',
-        '$sprites/monster_turtle.png',
-        '$sprites/monster_spiny.png',
-        '$sprites/monster_octopus.png',
-        ...corals,
-        ...seaweed,
-        ...plants,
-        ...rocks,
-      ];
+    bgCoastal,
+    bgCoral,
+    bgDeep,
+    bgArchipelago,
+    ...buoys,
+    ...nets,
+    boat1,
+    boat2,
+    boat3,
+    giant,
+    lift,
+    statue,
+    sunkenShip,
+    sunkenBoat,
+    rockLarge,
+    chestGolden,
+    artifactAncient,
+    '$sprites/fish_blue_tang.png',
+    '$sprites/fish_clown.png',
+    '$sprites/fish_tuna.png',
+    '$sprites/fish_yellow_tang.png',
+    '$sprites/fish_stripe.png',
+    '$sprites/fish_puffer.png',
+    '$sprites/fish_barracuda.png',
+    '$sprites/fish_purple.png',
+    '$sprites/fish_cosmic.png',
+    '$sprites/fish_golden.png',
+    '$sprites/fish_crystal.png',
+    '$sprites/fish_runic.png',
+    '$sprites/chest_wood.png',
+    '$sprites/chest_nautical.png',
+    '$sprites/chest_royal.png',
+    '$sprites/chest_sunken.png',
+    '$sprites/artifact_compass.png',
+    '$sprites/artifact_idol.png',
+    '$sprites/artifact_chalice.png',
+    '$sprites/artifact_medallion.png',
+    '$sprites/res_pearl.png',
+    '$sprites/res_shell.png',
+    '$sprites/res_crystal.png',
+    '$sprites/res_coral.png',
+    '$sprites/monster_angler.png',
+    '$sprites/monster_crab.png',
+    '$sprites/monster_kraken.png',
+    '$sprites/monster_eel.png',
+    '$sprites/monster_serpent.png',
+    '$sprites/monster_turtle.png',
+    '$sprites/monster_spiny.png',
+    '$sprites/monster_octopus.png',
+    ...corals,
+    ...seaweed,
+    ...plants,
+    ...rocks,
+  ];
 }
 
 class Sfx {

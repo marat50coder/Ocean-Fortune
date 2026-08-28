@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="splash_color">#041E42</color>
-    <!-- Backdrop behind the launcher/splash art. Sampled from Icon.png water
-         so round-mask corners read as a frame, same pattern as SkyLadder. -->
-    <color name="ic_launcher_background">#286E9D</color>
-    <color name="launch_bg">#286E9D</color>
-    <color name="launch_sky">#1A5A8A</color>
+    <color name="splash_color">#183F8C</color>
+    <color name="launch_bg">#183F8C</color>
+    <color name="ic_launcher_background">#183F8C</color>
 </resources>
